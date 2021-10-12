@@ -8,6 +8,7 @@
 
 # Examples
 - [Simple List](https://github.com/yogeshpaliyal/Android-Universal-Recycler-View-Adapter/wiki/Simple-List)
+- [Loading, Content , Error](https://github.com/yogeshpaliyal/Android-Universal-Recycler-View-Adapter/wiki/Loading,-Content,-Error)
 
 - [Multiple View Types](https://github.com/yogeshpaliyal/Android-Universal-Recycler-View-Adapter/wiki/Multiple-View-Types)
     - [Example 1](https://github.com/yogeshpaliyal/Android-Universal-Recycler-View-Adapter/wiki/Multiple-View-Types#example-1)
