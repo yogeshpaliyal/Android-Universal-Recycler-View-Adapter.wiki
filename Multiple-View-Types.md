@@ -1,4 +1,4 @@
-## Multiple View Types  
+## Example 1  
 Show multiple view types in your listing, for eg: heading and list  
 implement ```UniversalViewType``` in your model and override ```getLayoutId()```
 
@@ -69,7 +69,7 @@ val tempArray = ArrayList<SchoolListing>()
 View full [example](https://github.com/yogeshpaliyal/Android-Universal-Recycler-View-Adapter/tree/master/app/src/main/java/com/techpaliyal/androidkotlinmvvm/ui/multiple_view)
 
 
-## Multiple View Types Example 2
+## Example 2
 
 Show multiple, here 3 view types in your listing, for eg: message sent, message received and date header  
 implement ```UniversalViewType``` in your model and override ```getLayoutId()```
